@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Final</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Jardín Botánico</h1>
+        <p>Explora la flora nativa y sus secretos</p>
+    </header>
+
+
+    <div class="container">
+        
+        <section class="intro">
+            <h2>Bienvenidos a nuestra colección</h2>
+            <p>Un espacio dedicado a la conservación y apreciación de especies emblemáticas en
+                nuestra preparatoria.</p>
+        </section>
+
+        <section class="multimedia-principal">
+            <div class="video-box">
+                <h3>Recorrido Virtual</h3>
+                <video controls>
+                    <source src="video-jardin.mp4" type="video/mp4">
+                    Tu navegador no soporta videos integrados.
+                </video>
+            </div>
+            
+            <div class="foto-box">
+                <h3>Jardin Botánico</h3>
+                <img src="jardin-principal.jpeg" alt="Vista general del jardín botánico">
+            </div>
+        </section>
+
+        <h2>Nuestras Especies</h2>
+        
+        <section class="galeria-plantas">
+            
+            <article class="planta-card">
+                <img src="copal-blanco.jpeg" alt="Copal Blanco">
+                <div class="planta-info">
+                    <h3>Copal Blanco</h3>
+                    <p id="parrafo-a-leer" class="texto-lectura">Se describe esta especie, se consigna su uso como base para la elaboración de tintas para escritura y se ubica su origen en las localidades de Cuixco, Tepecuacuilco 
+                        e Youalla, hoy Iguala, en el estado de Guerrero. Su resina se usa como incienso y medicamento.</p>
+                </div>
+
+                <button id="btn-escuchar">Escuchar párrafo</button>
+
+<script>
+    const btnEscuchar = document.getElementById('btn-escuchar');
+    
+    // Capturamos el párrafo por su ID
+    const parrafo = document.getElementById('parrafo-a-leer');
+
+    if ('speechSynthesis' in window) {
+        
+        btnEscuchar.addEventListener('click', () => {
+            // Cancelar cualquier reproducción previa activa
+            window.speechSynthesis.cancel();
+
+            // Extraemos el texto limpio del párrafo usando textContent
+            const textoLimpio = parrafo.textContent.trim();
+
+            if (textoLimpio) {
+                const utterance = new SpeechSynthesisUtterance(textoLimpio);
+                utterance.lang = 'es-ES'; // Idioma configurado en español
+                
+                // Reproducir
+                window.speechSynthesis.speak(utterance);
+            }
+        });
+
+    } else {
+        alert("Tu navegador no soporta la reproducción de voz.");
+    }
+</script>
+
+            </article>
+
+            <article class="planta-card">
+                <img src="pitahaya-dulce.jpg" alt="Pitahaya Dulce">
+                <div class="planta-info">
+                    <h3>Pitahaya Dulce</h3>
+                    <p id="parrafo-a-leer" class="texto-lectura">Este llamativo cactus desarrolla esbeltas columnas de hasta 2,4 a 3 metros de altura. Crece vigorosamente 
+                        y posee interesantes espinas de color azul plateado sobre columnas peludas de color gris azulado.</p>
+                </div>
+
+                <button id="btn-escuchar">Escuchar párrafo</button>
+
+<script>
+    const btnEscuchar = document.getElementById('btn-escuchar');
+    
+    // Capturamos el párrafo por su ID
+    const parrafo = document.getElementById('parrafo-a-leer');
+
+    if ('speechSynthesis' in window) {
+        
+        btnEscuchar.addEventListener('click', () => {
+            // Cancelar cualquier reproducción previa activa
+            window.speechSynthesis.cancel();
+
+            // Extraemos el texto limpio del párrafo usando textContent
+            const textoLimpio = parrafo.textContent.trim();
+
+            if (textoLimpio) {
+                const utterance = new SpeechSynthesisUtterance(textoLimpio);
+                utterance.lang = 'es-ES'; // Idioma configurado en español
+                
+                // Reproducir
+                window.speechSynthesis.speak(utterance);
+            }
+        });
+
+    } else {
+        alert("Tu navegador no soporta la reproducción de voz.");
+    }
+</script>
+
+            </article>
+
+            <article class="planta-card">
+                <img src="jojoba.jpg" alt="Jojoba">
+                <div class="planta-info">
+                    <h3>Jojoba</h3>
+                    <p id="parrafo-a-leer" class="texto-lectura">Es una planta arbustiva originaria del desierto de Sonora, en México y Estados Unidos. Se caracteriza por producir 
+                        un aceite ceroso, el aceite de jojoba, que es ampliamente utilizado en cosmética y otros campos</p>
+                </div>
+
+                <button id="btn-escuchar">Escuchar párrafo</button>
+
+<script>
+    const btnEscuchar = document.getElementById('btn-escuchar');
+    
+    // Capturamos el párrafo por su ID
+    const parrafo = document.getElementById('parrafo-a-leer');
+
+    if ('speechSynthesis' in window) {
+        
+        btnEscuchar.addEventListener('click', () => {
+            // Cancelar cualquier reproducción previa activa
+            window.speechSynthesis.cancel();
+
+            // Extraemos el texto limpio del párrafo usando textContent
+            const textoLimpio = parrafo.textContent.trim();
+
+            if (textoLimpio) {
+                const utterance = new SpeechSynthesisUtterance(textoLimpio);
+                utterance.lang = 'es-ES'; // Idioma configurado en español
+                
+                // Reproducir
+                window.speechSynthesis.speak(utterance);
+            }
+        });
+
+    } else {
+        alert("Tu navegador no soporta la reproducción de voz.");
+    }
+</script>
+
+            </article>
+
+            <article class="planta-card">
+                <img src="echinocereus.jpg" alt="Echinocereus">
+                <div class="planta-info">
+                    <h3>Echinocereus</h3>
+                    <p id="parrafo-a-leer" class="texto-lectura">Echinocereus es un género de cactos acordonados, de pequeños a medianos, cilíndrico, con 50 especies del sudeste de EE. UU. y de México. Generalmente las 
+                        flores son grandes y los frutos comestibles. Muchas especies de Echinocereus prefieren pleno sol</p>
+                </div>
+                <button id="btn-escuchar">Escuchar párrafo</button>
+
+<script>
+    const btnEscuchar = document.getElementById('btn-escuchar');
+    
+    // Capturamos el párrafo por su ID
+    const parrafo = document.getElementById('parrafo-a-leer');
+
+    if ('speechSynthesis' in window) {
+        
+        btnEscuchar.addEventListener('click', () => {
+            // Cancelar cualquier reproducción previa activa
+            window.speechSynthesis.cancel();
+
+            // Extraemos el texto limpio del párrafo usando textContent
+            const textoLimpio = parrafo.textContent.trim();
+
+            if (textoLimpio) {
+                const utterance = new SpeechSynthesisUtterance(textoLimpio);
+                utterance.lang = 'es-ES'; // Idioma configurado en español
+                
+                // Reproducir
+                window.speechSynthesis.speak(utterance);
+            }
+        });
+
+    } else {
+        alert("Tu navegador no soporta la reproducción de voz.");
+    }
+</script>
+            </article>
+
+            <article class="planta-card">
+                <img src="opuntia.jpg" alt="Opuntia">
+                <div class="planta-info">
+                    <h3>Opuntia</h3>
+                    <p id="parrafo-a-leer" class="texto-lectura">El cactus de higo chumbo, también conocido como nopal, opuntia y otros nombres, es promocionado por tratar la diabetes, el colesterol alto, la obesidad 
+                        y la resaca. También es promocionado por sus propiedades antivirales y antiinflamatorias</p>
+                </div>
+                <button id="btn-escuchar">Escuchar párrafo</button>
+
+<script>
+    const btnEscuchar = document.getElementById('btn-escuchar');
+    
+    // Capturamos el párrafo por su ID
+    const parrafo = document.getElementById('parrafo-a-leer');
+
+    if ('speechSynthesis' in window) {
+        
+        btnEscuchar.addEventListener('click', () => {
+            // Cancelar cualquier reproducción previa activa
+            window.speechSynthesis.cancel();
+
+            // Extraemos el texto limpio del párrafo usando textContent
+            const textoLimpio = parrafo.textContent.trim();
+
+            if (textoLimpio) {
+                const utterance = new SpeechSynthesisUtterance(textoLimpio);
+                utterance.lang = 'es-ES'; // Idioma configurado en español
+                
+                // Reproducir
+                window.speechSynthesis.speak(utterance);
+            }
+        });
+
+    } else {
+        alert("Tu navegador no soporta la reproducción de voz.");
+    }
+</script>
+            </article>
+
+            <article class="planta-card">
+                <img src="biznaga.jpg" alt="Bisnaga">
+                <div class="planta-info">
+                    <h3>Biznaga</h3>
+                    <p id="parrafo-a-leer" class="texto-lectura">La biznaga es un tipo de cactus, específicamente del género Ferocactus, que se caracteriza por su forma columnar o barril. Es una planta muy emblemática del desierto
+                         mexicano, que ha sido utilizada tradicionalmente por sus frutos y como fuente de agua.</p>
+                </div>
+                <button id="btn-escuchar">Escuchar párrafo</button>
+
+<script>
+    const btnEscuchar = document.getElementById('btn-escuchar');
+    
+    // Capturamos el párrafo por su ID
+    const parrafo = document.getElementById('parrafo-a-leer');
+
+    if ('speechSynthesis' in window) {
+        
+        btnEscuchar.addEventListener('click', () => {
+            // Cancelar cualquier reproducción previa activa
+            window.speechSynthesis.cancel();
+
+            // Extraemos el texto limpio del párrafo usando textContent
+            const textoLimpio = parrafo.textContent.trim();
+
+            if (textoLimpio) {
+                const utterance = new SpeechSynthesisUtterance(textoLimpio);
+                utterance.lang = 'es-ES'; // Idioma configurado en español
+                
+                // Reproducir
+                window.speechSynthesis.speak(utterance);
+            }
+        });
+
+    } else {
+        alert("Tu navegador no soporta la reproducción de voz.");
+    }
+</script>
+            </article>
+
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Jardín Botánico - Conservando la naturaleza</p>
+    </footer>
+
+</body>
+</html>
